@@ -1,60 +1,71 @@
-# CodeIgniter 4 Framework
+# SISTEM PERPUSTAKAAN SEDERHANA
+Berisi fitur pencarian buku, hapus pencarian, dan menampilkan antrian buku yang sedang dipinjam.
 
-## What is CodeIgniter?
+### Cara Menggunakannya
+Cloning repository menggunakan command prompt atau git bash
 
-CodeIgniter is a PHP full-stack web framework that is light, fast, flexible and secure.
-More information can be found at the [official site](https://codeigniter.com).
+``` bash
+git clone https://github.com/nadyaemailstu-create/projek-pweb2
 
-This repository holds the distributable version of the framework.
-It has been built from the
-[development repository](https://github.com/codeigniter4/CodeIgniter4).
+Pindahkan direktori ke web server
+* Jika menggunakan Laragon (default path)
+  
+``` bash
+cp -r projek-pweb2 C:\laragon\www\projek-pweb2
+```
 
-More information about the plans for version 4 can be found in [CodeIgniter 4](https://forum.codeigniter.com/forumdisplay.php?fid=28) on the forums.
+* Jika menggunakan XAMPP (default path)
+  
+``` bash
+cp -r projek-pweb2 C:\xampp\htdocs\projek-pweb2
+```
 
-You can read the [user guide](https://codeigniter.com/user_guide/)
-corresponding to the latest version of the framework.
+Kemudian pindah path ke lokasi direktori, dan buka menggunakan text editor kesayangan anda.
 
-## Important Change with index.php
+``` bash
+cd C:\xampp\htdocs\projek-pweb2
+```
 
-`index.php` is no longer in the root of the project! It has been moved inside the *public* folder,
-for better security and separation of components.
+``` bash
+code .
+```
 
-This means that you should configure your web server to "point" to your project's *public* folder, and
-not to the project root. A better practice would be to configure a virtual host to point there. A poor practice would be to point your web server to the project root and expect to enter *public/...*, as the rest of your logic and the
-framework are exposed.
+Jangan lupa untuk menjalankan Laragon/XAMPP dan buka di browser tercinta anda.
 
-**Please** read the user guide for a better explanation of how CI4 works!
+``` bash
+php spark serve
+```
+---
 
-## Repository Management
+### Cara Collaboration
+1. Buka terminal pada VSCode, tekan <b>ctrl + `</b> pada keyboard.
 
-We use GitHub issues, in our main repository, to track **BUGS** and to track approved **DEVELOPMENT** work packages.
-We use our [forum](http://forum.codeigniter.com) to provide SUPPORT and to discuss
-FEATURE REQUESTS.
+2. Tambahkan file yang akan di push
+```bash
+git add .
+```
 
-This repository is a "distribution" one, built by our release preparation script.
-Problems with it can be raised on our forum, or as issues in the main repository.
+3. Tuliskan pesan Commits
+```bash
+git commit -m "isi pesan"
+```
+nb: diusahakan menggunakan semantik commit <a href='https://www.codepolitan.com/blog/panduan-mendalam-tentang-github-semantic-commit/'>Klik disini untuk melihat</a>.<br>
 
-## Contributing
+4. Buat branch baru
+```bash
+git branch -M "nama-branch"
+```
+nb: untuk nama brach kalian bebas, tetapi kalau bisa menggunakan nama kalian sendiri agar memudahkan.
 
-We welcome contributions from the community.
+5. Lakukan push ke github
+```bash
+git push -u origin nama-branch
+```
+nb: nama branch disini, nama yg anda bikin tadi.
 
-Please read the [*Contributing to CodeIgniter*](https://github.com/codeigniter4/CodeIgniter4/blob/develop/CONTRIBUTING.md) section in the development repository.
+6. Tunggulah hingga proses selesai, kemudian buka github untuk memastikan apakah file sudah terupdate atau belum.
 
-## Server Requirements
-
-PHP version 8.1 or higher is required, with the following extensions installed:
-
-- [intl](http://php.net/manual/en/intl.requirements.php)
-- [mbstring](http://php.net/manual/en/mbstring.installation.php)
-
-> [!WARNING]
-> - The end of life date for PHP 7.4 was November 28, 2022.
-> - The end of life date for PHP 8.0 was November 26, 2023.
-> - If you are still using PHP 7.4 or 8.0, you should upgrade immediately.
-> - The end of life date for PHP 8.1 will be December 31, 2025.
-
-Additionally, make sure that the following extensions are enabled in your PHP:
-
-- json (enabled by default - don't turn it off)
-- [mysqlnd](http://php.net/manual/en/mysqlnd.install.php) if you plan to use MySQL
-- [libcurl](http://php.net/manual/en/curl.requirements.php) if you plan to use the HTTP\CURLRequest library
+nb: seringlah melakukan git pull pada saat membuka vscode pertama kali, agar code dalam vscode selalu terupdate sesuai dengan github.
+```
+git pull
+```
