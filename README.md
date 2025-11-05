@@ -6,8 +6,10 @@ Cloning repository menggunakan command prompt atau git bash
 
 ``` bash
 git clone https://github.com/nadyaemailstu-create/projek-pweb2
+```
 
 Pindahkan direktori ke web server
+
 * Jika menggunakan Laragon (default path)
   
 ``` bash
